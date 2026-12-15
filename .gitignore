@@ -1,0 +1,18 @@
+# Private inputs and outputs
+/data/
+/private/
+/inputs/
+/outputs/
+/reports/
+/secrets/
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.docx
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+.DS_Store
