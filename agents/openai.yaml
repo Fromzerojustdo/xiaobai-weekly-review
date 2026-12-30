@@ -1,0 +1,13 @@
+interface:
+  display_name: 小白的周复盘
+  short_description: 从日记与对话中看见变化，深入追问，更新判断，选定下一步
+  default_prompt: 用 $xiaobai-weekly-review 帮我做上周的个人复盘，看看哪些判断值得更新。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
