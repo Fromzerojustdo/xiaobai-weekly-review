@@ -1,24 +1,21 @@
-# 小白周复盘 Skill · v0.2.0
+# 小白周复盘 Skill · v0.1.0
 
-先看一屏摘要，按需读证据和跨周档案。先验收上次选择，再决定本周是否值得改变。允许零实验。
-
-## 一句话开始
-
-> 大白，复盘上周。先看看上次的判断还成立吗，帮我找出下周最值得留时间的一件事。
+输入：日复盘、上周结论、可选时间及项目资料。
+输出：周报告、实验候选、待审核长期结论。
 
 ## 使用
 1. 在支持 Agent Skills 的 Agent 中，将本仓库根目录作为 `xiaobai-weekly-review` Skill 安装到产品指定位置，或打开仓库并明确要求读取 `SKILL.md` 及其引用文件。GitHub 本身不执行 Skill。
-2. 优先使用已授权的日复盘和上一份私人周报。可补充时间、健康、项目等资料。没有历史也能开始，缺项会标明。
-3. 阅读[一屏摘要和详细报告模板](references/report-template.md)。四类档案随私人周报传递，具体见[接续与 90 天验收](references/continuity.md)。只有下次仍能访问这些记录，才能接着核对。
-4. 同一周追加资料时，可以说“补充这周的时间记录，请修订原判断并说明变化”。不会自动更新外部笔记、配置定时任务或连接数据源。
+2. 提供当次输入或授权数据源。
+3. 调用示例：按我的周复盘 Skill 复盘最近七天。
+4. 审阅结果，根据 `AGENTS.md` 迭代。
 
 ## 隐私
 仓库只保存方法、空白模板、合成案例和变更记录。真实日记、账单、凭证、原始附件和报告不得提交；提交前检查差异。
 
 ## 验收
-`python tests/validate_structure.py` 检查版本、引用和模板约束。按 [合成用例](tests/acceptance.md) 另行验证语义。结构检查不能证明实际数据源已连通或 90 天目标已达成。
+`python tests/validate_structure.py` 检查结构；`tests/acceptance.md` 为待执行的语义回归用例。未完成真实数据端到端验证。
 
 ## 来源
-由 `xiaobai-personal-skills` v0.1.0 拆分，原提交 `47c3915d56c0f6a73bbc984f25aede4c6c496b31`。独立仓库从 v0.1.0 开始记录变更。
+由 `xiaobai-personal-skills` v0.1.0 拆分，原提交 `47c3915d56c0f6a73bbc984f25aede4c6c496b31`。原 Skill 内容及参考模板保持不变；独立仓库重新建立 Git 历史。
 
 格式参考：https://agentskills.io/specification
